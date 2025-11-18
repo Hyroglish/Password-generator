@@ -1,0 +1,54 @@
+body {
+    background: white;
+    color: black;
+    font-family:Georgia, 'Times New Roman', Times, serif  ;
+    margin-left: 40px;
+ 
+
+
+}
+h1 {
+    color: black;
+    font-size: 35px;
+    margin-bottom: 0px;
+
+}
+h3 {
+    margin: 10pxpx 0px 35px 0px;
+    color: darkgreen;
+    font-size: 30px;
+    font-family:Georgia, 'Times New Roman', Times, serif  
+}
+#body {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    background: lightgrey;
+    border: 2px solid black;
+    border-radius: 10px;
+    height: 100%;
+
+}
+#random-password-generator {
+    width: 300px;
+    height: 50px;
+    border: 3px solid black;
+    border-radius: 20px;
+    font-size: 15px;
+    font-weight: bold;
+    margin: 10px 0px 20px 0px;
+}
+#passwords-stage {
+    width: 430px;
+    display: flex;
+    justify-content: space-between
+}
+p {
+    background: rgb(184, 176, 176);
+    width: 160px;
+    height: 25px;
+    padding: 15px 10px;
+    border-radius: 10px;
+    color: darkgreen;
+}
